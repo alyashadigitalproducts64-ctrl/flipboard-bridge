@@ -1,0 +1,6 @@
+{
+  "name": "FlipBridge",
+  "description": "Automatic Blogger to Flipboard magazine publisher supporting unlimited accounts and blogs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
